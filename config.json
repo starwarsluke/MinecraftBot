@@ -1,0 +1,15 @@
+{
+  "host": "JakiSkywalkr.aternos.me",
+  "port": 34115,
+  "username": "MinecraftBot",
+  "version": "1.20.1",
+  "maxRetries": 10,
+  "baseRetryDelay": 5000,
+  "searchRadius": 64,
+  "lowHealthThreshold": 10,
+  "lowFoodThreshold": 10,
+  "fleeDistance": 16,
+  "enablePatrol": false,
+  "patrolWaypoints": [],
+  "logLevel": "info"
+}

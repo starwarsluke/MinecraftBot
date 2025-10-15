@@ -1,0 +1,37 @@
+{
+  "host": "JakiSkywalkr.aternos.me",
+  "port": 34115,
+  "username": "MinecraftBot",
+  "version": "1.20.1",
+  "maxRetries": 10,
+  "baseRetryDelay": 5000,
+  "searchRadius": 64,
+  "lowHealthThreshold": 10,
+  "lowFoodThreshold": 10,
+  "fleeDistance": 16,
+  "enablePatrol": false,
+  "patrolWaypoints": [
+    {
+      "name": "Spawn",
+      "x": 0,
+      "y": 64,
+      "z": 0,
+      "delay": 3000
+    },
+    {
+      "name": "North Point",
+      "x": 0,
+      "y": 64,
+      "z": 50,
+      "delay": 3000
+    },
+    {
+      "name": "East Point",
+      "x": 50,
+      "y": 64,
+      "z": 0,
+      "delay": 3000
+    }
+  ],
+  "logLevel": "info"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "minecraft-automation-bot",
+  "version": "1.0.0",
+  "description": "Production-ready Minecraft automation bot with village finding, sleep cycles, and survival behaviors",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "mocha test/**/*.test.js --timeout 10000",
+    "lint": "eslint src/**/*.js index.js test/**/*.js",
+    "lint:fix": "eslint src/**/*.js index.js test/**/*.js --fix"
+  },
+  "keywords": [
+    "minecraft",
+    "bot",
+    "automation",
+    "mineflayer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chai": "^6.2.0",
+    "eslint": "^9.37.0",
+    "mineflayer": "^4.25.0",
+    "mineflayer-collectblock": "^1.6.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "mocha": "^11.7.4",
+    "prismarine-viewer": "^1.33.0",
+    "winston": "^3.18.3",
+    "winston-daily-rotate-file": "^5.0.0"
+  }
+}

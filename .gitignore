@@ -1,0 +1,13 @@
+node_modules/
+npm-debug.log
+.env
+config.json
+*.log
+.DS_Store
+logs/
+data/
+attached_assets/
+coverage/
+.nyc_output/
+.eslintcache
+Thumbs.db
